@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des Conflits - Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Gestion des Conflits</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="definition.html">Définition</a></li>
+            <li><a href="causes.html">Causes</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <div class="quiz-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="question-card" id="question-card">
+                <h2 id="question-text">Question</h2>
+                <div class="options" id="options">
+                    <!-- Options will be populated by JS -->
+                </div>
+                <button id="next-btn" class="btn" style="display: none;">Suivant</button>
+            </div>
+            <div class="result-card" id="result-card" style="display: none;">
+                <h2>Résultats</h2>
+                <p id="score-text">Votre score: 0/4</p>
+                <p id="feedback-text">Excellent travail!</p>
+                <button class="btn" onclick="restartQuiz()">Recommencer</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
